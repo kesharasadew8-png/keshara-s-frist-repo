@@ -1,4 +1,4 @@
-<img width="1894" height="1022" alt="image" src="https://github.com/user-attachments/assets/70bf21ad-0165-4f92-9850-c32b90e7946e" /># 👋 Hey there! I'm keshara sadew
+# 👋 Hey there! I'm keshara sadew
 
 ### 🚀 Welcome to my very first GitHub repository!
 
